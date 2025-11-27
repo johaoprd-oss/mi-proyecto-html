@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Dragón de Europa</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f0f8ff;
+      color: #2c3e50;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    .content {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+    }
+    h1 {
+      color: #2980b9;
+      text-align: center;
+    }
+    img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+    .nav-buttons {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 10px;
+    }
+    .btn {
+      padding: 10px 20px;
+      background: #3498db;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background: #2980b9;
+    }
+    .home-link {
+      display: block;
+      text-align: center;
+      margin-top: 30px;
+    }
+    .home-link img {
+      width: 60px;
+      height: auto;
+      border-radius: 50%;
+      transition: transform 0.2s;
+    }
+    .home-link img:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+  <div class="content">
+    <h1>🐉 El Dragón de Europa</h1>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Dragon_illustration.jpg/800px-Dragon_illustration.jpg" alt="Dragón europeo">
+
+    <!-- Botón "Ir abajo" va aquí, justo debajo de la imagen -->
+    <div class="nav-buttons">
+      <a href="#" class="btn" onclick="window.scrollTo(0,0); return false;">⬆️ Ir arriba</a>
+      <a href="#" class="btn" onclick="window.scrollTo(0,document.body.scrollHeight); return false;">⬇️ Ir abajo</a>
+    </div>
+
+    <p>En la mitología europea, los dragones son criaturas legendarias que aparecen en numerosas culturas, desde la nórdica hasta la eslava, pasando por la celta y la germánica. A diferencia de los dragones orientales, que suelen ser símbolos de sabiduría y buena fortuna, los dragones europeos son a menudo representados como seres malévolos, guardianes de tesoros y enemigos de los héroes.</p>
+
+    <p>Uno de los relatos más famosos es el de San Jorge y el Dragón. Según la leyenda, San Jorge, un caballero cristiano, liberó a una ciudad del yugo de un dragón que exigía sacrificios humanos. Tras una feroz batalla, San Jorge mató al dragón y convirtió a los habitantes al cristianismo.</p>
+
+    <p>Otro ejemplo notable es Fafnir, de la mitología nórdica. Originalmente un enano, Fafnir se transformó en dragón por su codicia tras asesinar a su padre para quedarse con un tesoro maldito. Finalmente fue asesinado por el héroe Sigurd.</p>
+
+    <p>En Gales, el dragón rojo (Y Ddraig Goch) es un símbolo nacional que aparece en la bandera del país. Según la leyenda, este dragón representa a los celtas galeses en su lucha contra los invasores sajones, simbolizados por un dragón blanco.</p>
+
+    <p>Los dragones también aparecen en la literatura medieval, como en el poema anglosajón "Beowulf", donde el héroe debe enfrentarse a un dragón que custodia un tesoro ancestral. Este enfrentamiento resulta fatal para Beowulf, lo que subraya la fuerza y peligrosidad de estas criaturas.</p>
+
+    <p>A lo largo de los siglos, el dragón europeo ha evolucionado en la cultura popular, pasando de ser un símbolo del caos y el mal a convertirse en una figura de poder, misterio e incluso nobleza en obras modernas como "El Hobbit" de J.R.R. Tolkien o la saga "Juego de Tronos".</p>
+
+    <p>La fascinación por los dragones persiste hoy en día, no solo como figuras mitológicas, sino como metáforas de los desafíos internos y externos que enfrenta la humanidad. Su imagen sigue inspirando arte, literatura, cine y videojuegos en todo el mundo.</p>
+
+    <!-- Botón "Ir arriba" va aquí, al final del texto -->
+    <div class="nav-buttons">
+      <a href="#" class="btn" onclick="window.scrollTo(0,0); return false;">⬆️ Ir arriba</a>
+      <a href="#" class="btn" onclick="window.scrollTo(0,document.body.scrollHeight); return false;">⬇️ Ir abajo</a>
+    </div>
+
+    <!-- Imagen que lleva al inicio, colocada AL FINAL del texto como pediste -->
+    <div class="home-link">
+      <a href="index.html">
+        <img src="https://cdn-icons-png.flaticon.com/512/25/25694.png" alt="Volver al Inicio">
+      </a>
+      <p>Volver al Inicio</p>
+    </div>
+  </div>
+</body>
+</html>
