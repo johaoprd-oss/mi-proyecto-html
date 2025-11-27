@@ -2,69 +2,93 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name=" viewport" content="width=device-width, initial-scale=1.0">
   <title>Mitos y Leyendas del Mundo</title>
   <style>
     body {
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      background: #fff9f9;
-      color: #4a2c5f;
+      background-image: url('https://e6gi275r6pm.exactdn.com/wp-content/uploads/Dragon.jpg?strip=all&lossy=1&ssl=1');
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
       margin: 0;
-      padding: 20px;
-      line-height: 1.6;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #fff;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.7);
+    }
+    .container {
+      max-width: 800px;
+      padding: 40px 20px;
+      background: rgba(0, 0, 0, 0.55);
+      border-radius: 16px;
+      margin-top: 30px;
+      margin-bottom: 30px;
+      backdrop-filter: blur(4px);
     }
     .header {
       text-align: center;
       margin-bottom: 30px;
     }
     h1 {
-      color: #d46b9e;
+      font-size: 2.6rem;
+      margin: 0;
+      color: #ffd6e7;
     }
     .info {
-      background: #f8e8f0;
-      padding: 15px;
-      border-radius: 10px;
-      margin-bottom: 25px;
-      max-width: 600px;
-      margin-left: auto;
-      margin-right: auto;
+      background: rgba(255, 255, 255, 0.15);
+      padding: 18px;
+      border-radius: 12px;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+    .info p {
+      margin: 8px 0;
+      font-size: 1.1rem;
     }
     .links {
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 15px;
+      gap: 18px;
     }
     .link-item {
-      background: #ffebf3;
-      padding: 12px 25px;
-      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.25);
+      padding: 14px 30px;
+      border-radius: 10px;
       text-decoration: none;
-      color: #8a3a68;
+      color: #ffebf3;
       font-weight: bold;
-      width: 250px;
+      width: 280px;
       text-align: center;
-      transition: background 0.3s;
+      transition: background 0.3s, transform 0.2s;
+      border: 1px solid rgba(255, 255, 255, 0.3);
     }
     .link-item:hover {
-      background: #ffd6e7;
+      background: rgba(255, 255, 255, 0.4);
+      transform: translateY(-2px);
     }
   </style>
 </head>
 <body>
-  <div class="header">
-    <h1>✨ Mitos y Leyendas del Mundo ✨</h1>
-  </div>
+  <div class="container">
+    <div class="header">
+      <h1>✨ Mitos y Leyendas del Mundo ✨</h1>
+    </div>
 
-  <div class="info">
-    <p><strong>Nombre:</strong> __________________________</p>
-    <p><strong>Grado:</strong> __________________________</p>
-  </div>
+    <div class="info">
+      <p><strong>Nombre:</strong> Johao Prado</p>
+      <p><strong>Grado:</strong> 11°C</p>
+    </div>
 
-  <div class="links">
-    <a href="pagina1.html" class="link-item">🐉 El Dragón de Europa</a>
-    <a href="pagina2.html" class="link-item">🧜‍♀️ La Sirena de Caribe</a>
-    <a href="pagina3.html" class="link-item">👻 El Chupacabras</a>
+    <div class="links">
+      <a href="pagina1.html" class="link-item">🐉 El Dragón de Europa</a>
+      <a href="pagina2.html" class="link-item">🧜‍♀️ La Sirena del Caribe</a>
+      <a href="pagina3.html" class="link-item">👻 El Chupacabras</a>
+    </div>
   </div>
 </body>
 </html>
